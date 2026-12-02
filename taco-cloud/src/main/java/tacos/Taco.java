@@ -40,10 +40,10 @@ public class Taco {
   public BigDecimal getPrice() {
     BigDecimal total = BigDecimal.ZERO;
     if (ingredients != null) {
-        for (Ingredient ingredient : ingredients) {
-            total = total.add(ingredient.getPrice());
-        }
+      for (Ingredient ingredient : ingredients) {
+        total = total.add(ingredient.getPrice());
+      }
     }
     return total;
-}
+  }
 }
