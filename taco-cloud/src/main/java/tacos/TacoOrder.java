@@ -1,5 +1,6 @@
 package tacos;
 
+import jakarta.persistence.ManyToOne;
 import java.io.Serializable;
 import java.math.BigDecimal;
 import java.util.ArrayList;
@@ -32,6 +33,9 @@ public class TacoOrder implements Serializable {
 
   private Date placedAt = new Date();
 
+  @ManyToOne
+  private User user;
+  
   @NotBlank(message="Delivery name is required")
   private String deliveryName;
 
