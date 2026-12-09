@@ -34,6 +34,8 @@ public class DesignTacoController {
   private final IngredientRepository ingredientRepo;
   private final UserRepository userRepo;
 
+  private UserRepository userRepo;
+
   public DesignTacoController(
         IngredientRepository ingredientRepo,
         UserRepository userRepo) {
@@ -65,9 +67,15 @@ public class DesignTacoController {
 
   @ModelAttribute(name = "user")
   public User user(Principal principal) {
+<<<<<<< HEAD
     String username = principal.getName();
     User user = userRepo.findByUsername(username);
     return user;
+=======
+	    String username = principal.getName();
+	    User user = userRepo.findByUsername(username);
+	    return user;
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
   }
 
   @GetMapping

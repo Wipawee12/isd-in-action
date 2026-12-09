@@ -1,4 +1,8 @@
 package tacos.security;
+<<<<<<< HEAD
+=======
+
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
 import org.springframework.security.crypto.password.PasswordEncoder;
 import lombok.Data;
 import tacos.User;
@@ -14,6 +18,7 @@ public class RegistrationForm {
   private String state;
   private String zip;
   private String phone;
+<<<<<<< HEAD
   
   public User toUser(PasswordEncoder passwordEncoder) {
     return new User(
@@ -28,3 +33,18 @@ public class RegistrationForm {
   }
   
 }
+=======
+
+  public User toUser(PasswordEncoder passwordEncoder) {
+    return new User(
+        username,
+        passwordEncoder.encode(password),
+        fullname,
+        street,
+        city,
+        state,
+        zip,
+        phone);
+  }
+}
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
