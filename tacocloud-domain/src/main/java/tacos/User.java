@@ -19,11 +19,7 @@ import lombok.NoArgsConstructor;
 import lombok.RequiredArgsConstructor;
 
 @Entity
-<<<<<<< HEAD
-@Table(name = "Users")
-=======
 @Table(name = "users")
->>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
 @Data
 @NoArgsConstructor(access = AccessLevel.PRIVATE, force = true)
 @RequiredArgsConstructor
@@ -50,27 +46,6 @@ public class User implements UserDetails {
   }
 
   @Override
-<<<<<<< HEAD
-  public boolean isAccountNonExpired() {
-    return true;
-  }
-
-  @Override
-  public boolean isAccountNonLocked() {
-    return true;
-  }
-
-  @Override
-  public boolean isCredentialsNonExpired() {
-    return true;
-  }
-
-  @Override
-  public boolean isEnabled() {
-    return true;
-  }
-
-=======
   public boolean isAccountNonExpired() { return true; }
 
   @Override
@@ -81,5 +56,4 @@ public class User implements UserDetails {
 
   @Override
   public boolean isEnabled() { return true; }
->>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
 }
